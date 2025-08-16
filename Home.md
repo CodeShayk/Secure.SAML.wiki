@@ -1,4 +1,4 @@
-# Secure.SAML - Comprehensive Documentation
+# Secure.SAML - Developer Guide
 
 ## Table of Contents
 1. [Overview](#overview)
